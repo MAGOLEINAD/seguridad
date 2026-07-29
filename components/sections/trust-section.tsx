@@ -1,0 +1,47 @@
+import { Clock, HeadphonesIcon, ShieldCheck, Wrench } from "lucide-react";
+import { Container } from "@/components/ui/container";
+
+const items = [
+  {
+    icon: Clock,
+    title: "Monitoreo 24/7",
+    description: "Vigilancia y respuesta permanente, todos los días del año.",
+  },
+  {
+    icon: Wrench,
+    title: "Instalación profesional",
+    description: "Equipo técnico propio, sin intermediarios ni tercerización.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Tecnología de punta",
+    description: "Equipos actualizados de las principales marcas del mercado.",
+  },
+  {
+    icon: HeadphonesIcon,
+    title: "Soporte post-venta",
+    description: "Acompañamiento y mantenimiento después de la instalación.",
+  },
+];
+
+export function TrustSection() {
+  return (
+    <section className="border-b border-border py-16">
+      <Container>
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {items.map(({ icon: Icon, title, description }) => (
+            <div key={title} className="flex flex-col items-start gap-3">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary">
+                <Icon className="h-6 w-6" aria-hidden />
+              </span>
+              <p className="font-semibold text-primary">{title}</p>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                {description}
+              </p>
+            </div>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}

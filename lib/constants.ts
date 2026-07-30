@@ -18,8 +18,9 @@ export const empresa = {
   },
 } as const;
 
+// TODO: cambiar a "https://romeoseguridad.com.ar" (o setear NEXT_PUBLIC_SITE_URL) cuando el dominio esté activo.
 export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://romeoseguridad.com.ar";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://romeoseguridad.netlify.app";
 
 export function whatsappLink(mensaje = "Hola, quiero más información sobre sus servicios de seguridad.") {
   const texto = encodeURIComponent(mensaje);

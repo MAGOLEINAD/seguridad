@@ -85,7 +85,7 @@ export default async function ServicioDetailPage({ params }: Props) {
               ))}
             </div>
 
-            <h2 className="mt-10 text-xl font-semibold text-primary">
+            <h2 className="mt-10 text-xl font-semibold text-foreground">
               Beneficios
             </h2>
             <ul className="mt-4 space-y-3">
@@ -124,7 +124,7 @@ export default async function ServicioDetailPage({ params }: Props) {
 
       <section className="border-t border-border bg-muted py-20">
         <Container>
-          <h2 className="text-2xl font-bold tracking-tight text-primary">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground">
             Otros servicios
           </h2>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

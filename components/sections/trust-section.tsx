@@ -43,10 +43,10 @@ export function TrustSection() {
           <div className="grid gap-8 sm:grid-cols-2">
             {items.map(({ icon: Icon, title, description }) => (
               <div key={title} className="flex flex-col items-start gap-3">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary">
+                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent">
                   <Icon className="h-6 w-6" aria-hidden />
                 </span>
-                <p className="font-semibold text-primary">{title}</p>
+                <p className="font-semibold text-foreground">{title}</p>
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {description}
                 </p>

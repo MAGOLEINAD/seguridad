@@ -14,12 +14,12 @@ export function ServicioCard({ slug }: { slug: string }) {
     <button
       type="button"
       onClick={() => open(slug)}
-      className="group flex h-full w-full flex-col rounded-2xl border border-border bg-white p-7 text-left shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+      className="group flex h-full w-full flex-col rounded-2xl border border-border bg-card p-7 text-left shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
     >
-      <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary transition-colors group-hover:bg-accent group-hover:text-accent-foreground">
+      <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent transition-colors group-hover:bg-accent group-hover:text-accent-foreground">
         <Icon className="h-6 w-6" aria-hidden />
       </span>
-      <h3 className="mt-5 text-lg font-semibold text-primary">{nombre}</h3>
+      <h3 className="mt-5 text-lg font-semibold text-foreground">{nombre}</h3>
       <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
         {descripcionCorta}
       </p>

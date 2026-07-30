@@ -25,7 +25,7 @@ export const servicios: Servicio[] = [
     descripcionCorta:
       "Videovigilancia HD y 4K para monitorear tu hogar o negocio las 24 horas, desde cualquier lugar.",
     descripcionLarga: [
-      "Instalamos sistemas de videovigilancia con cámaras HD y 4K, visión nocturna y detección inteligente de movimiento, adaptados al tamaño y las necesidades de tu casa, comercio o empresa en Buenos Aires.",
+      "Instalamos sistemas de videovigilancia con cámaras HD y 4K, visión nocturna y detección inteligente de movimiento, adaptados al tamaño y las necesidades de tu casa, comercio o empresa en CABA.",
       "Accedé a las grabaciones en vivo o en diferido desde tu celular o computadora, con almacenamiento en la nube o en disco local, y recibí alertas automáticas ante cualquier actividad sospechosa.",
     ],
     beneficios: [

@@ -27,7 +27,7 @@ export function Footer() {
           </div>
           <p className="mt-3 text-sm leading-relaxed text-white/70">
             {empresa.eslogan}. Seguridad electrónica profesional para hogares
-            y empresas en Buenos Aires.
+            y empresas en CABA.
           </p>
           <div className="mt-5 flex gap-3">
             {socialLinks.map(({ label, href, icon: Icon }) => (
@@ -87,7 +87,7 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-white/70">
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
-              <span>{empresa.direccion.ciudad}, {empresa.direccion.pais}</span>
+              <span>CABA, {empresa.direccion.pais}</span>
             </li>
             <li className="flex items-center gap-2">
               <Phone className="h-4 w-4 shrink-0 text-accent" aria-hidden />
@@ -105,7 +105,7 @@ export function Footer() {
             © {new Date().getFullYear()} {empresa.nombre}. Todos los derechos
             reservados.
           </p>
-          <p>Buenos Aires, Argentina</p>
+          <p>CABA, Argentina</p>
         </Container>
       </div>
     </footer>

@@ -24,7 +24,7 @@ const infoItems = [
   {
     icon: MapPin,
     title: "Zona de cobertura",
-    value: "CABA y Gran Buenos Aires, Argentina",
+    value: "CABA, Argentina",
   },
   {
     icon: Clock,
@@ -81,7 +81,7 @@ export default function ContactoPage() {
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center gap-3 rounded-xl border border-border bg-white px-4 py-3 text-sm font-medium text-primary transition-colors hover:border-accent hover:text-accent"
+                    className="group flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent hover:text-accent"
                   >
                     <servicio.icon className="h-5 w-5 shrink-0 text-accent" aria-hidden />
                     {servicio.nombre}
@@ -93,17 +93,17 @@ export default function ContactoPage() {
 
           <div className="lg:col-span-2">
             <div className="rounded-2xl border border-border bg-muted p-7">
-              <h2 className="text-lg font-semibold text-primary">
+              <h2 className="text-lg font-semibold text-foreground">
                 También podés contactarnos por
               </h2>
               <ul className="mt-6 space-y-5">
                 {infoItems.map(({ icon: Icon, title, value, href }) => (
                   <li key={title} className="flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-primary">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-card text-accent">
                       <Icon className="h-5 w-5" aria-hidden />
                     </span>
                     <div>
-                      <p className="text-sm font-medium text-primary">{title}</p>
+                      <p className="text-sm font-medium text-foreground">{title}</p>
                       {href ? (
                         <a href={href} className="text-sm text-muted-foreground hover:text-accent">
                           {value}

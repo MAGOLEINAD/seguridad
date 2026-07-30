@@ -6,6 +6,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { WhatsAppButton } from "@/components/layout/whatsapp-button";
 import { ServicioDrawerProvider } from "@/components/sections/servicio-drawer";
+import { ThemeProvider } from "@/components/theme-provider";
 import { empresa, siteUrl } from "@/lib/constants";
 import { localBusinessJsonLd } from "@/lib/seo";
 
@@ -47,18 +48,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es-AR" className={`${inter.variable} h-full antialiased`}>
+    <html
+      lang="es-AR"
+      className={`${inter.variable} h-full antialiased`}
+      suppressHydrationWarning
+    >
       <body className="flex min-h-full flex-col">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd()) }}
         />
-        <ServicioDrawerProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <WhatsAppButton />
-        </ServicioDrawerProvider>
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+          <ServicioDrawerProvider>
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+            <WhatsAppButton />
+          </ServicioDrawerProvider>
+        </ThemeProvider>
         {gaId && (
           <>
             <Script

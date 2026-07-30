@@ -7,13 +7,13 @@ import { BlueprintGridIllustration } from "@/components/illustrations/blueprint-
 export function ServiciosGrid() {
   return (
     <section className="relative overflow-hidden bg-muted py-20">
-      <BlueprintGridIllustration className="pointer-events-none absolute -right-20 -top-10 h-80 w-80 text-primary/20" />
+      <BlueprintGridIllustration className="pointer-events-none absolute -right-20 -top-10 h-80 w-80 text-foreground/10" />
       <Container className="relative">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-accent">
             Nuestros servicios
           </p>
-          <h2 className="mt-3 text-3xl font-bold tracking-tight text-primary sm:text-4xl">
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Soluciones de seguridad para cada necesidad
           </h2>
           <p className="mt-4 text-muted-foreground">

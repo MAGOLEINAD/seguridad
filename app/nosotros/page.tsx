@@ -40,7 +40,7 @@ export default function NosotrosPage() {
     <>
       <PageHeader
         eyebrow="Nosotros"
-        title="Especialistas en seguridad electrónica en Buenos Aires"
+        title="Especialistas en seguridad electrónica en CABA"
         description="Ayudamos a familias, comercios e industrias a proteger lo que más les importa con tecnología confiable e instalación profesional."
         breadcrumbs={[{ label: "Inicio", href: "/" }, { label: "Nosotros" }]}
         illustration={
@@ -51,7 +51,7 @@ export default function NosotrosPage() {
       <section className="py-20">
         <Container>
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="text-2xl font-bold tracking-tight text-primary sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
               Seguridad pensada para cada cliente
             </h2>
             <p className="mt-4 text-muted-foreground">
@@ -67,10 +67,10 @@ export default function NosotrosPage() {
           <div className="mt-16 grid gap-8 sm:grid-cols-3">
             {valores.map(({ icon: Icon, title, description }) => (
               <div key={title} className="rounded-2xl border border-border p-7">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary">
+                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent">
                   <Icon className="h-6 w-6" aria-hidden />
                 </span>
-                <h3 className="mt-5 font-semibold text-primary">{title}</h3>
+                <h3 className="mt-5 font-semibold text-foreground">{title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {description}
                 </p>
@@ -81,19 +81,18 @@ export default function NosotrosPage() {
       </section>
 
       <section className="relative overflow-hidden border-t border-border bg-muted py-20">
-        <PinClusterIllustration className="pointer-events-none absolute inset-x-0 bottom-0 h-32 w-full text-primary/15" />
+        <PinClusterIllustration className="pointer-events-none absolute inset-x-0 bottom-0 h-32 w-full text-foreground/10" />
         <Container className="relative flex flex-col items-center gap-4 text-center">
           <span className="relative flex h-12 w-12 items-center justify-center">
             <span className="absolute inset-0 animate-ping rounded-full bg-accent/20" aria-hidden />
-            <span className="absolute inset-0 rounded-full bg-primary/5" aria-hidden />
-            <MapPin className="relative h-6 w-6 text-primary" aria-hidden />
+            <span className="absolute inset-0 rounded-full bg-accent/10" aria-hidden />
+            <MapPin className="relative h-6 w-6 text-accent" aria-hidden />
           </span>
-          <h2 className="text-2xl font-bold tracking-tight text-primary sm:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
             Zona de cobertura
           </h2>
           <p className="max-w-xl text-muted-foreground">
-            Brindamos instalación y servicio técnico en Ciudad Autónoma de
-            Buenos Aires y Gran Buenos Aires. Consultanos por tu zona.
+            Brindamos instalación y servicio técnico en CABA. Consultanos por tu zona.
           </p>
         </Container>
       </section>

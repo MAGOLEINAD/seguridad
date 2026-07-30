@@ -74,16 +74,16 @@ export function ServicioDrawerProvider({ children }: { children: ReactNode }) {
             role="dialog"
             aria-modal="true"
             aria-labelledby="servicio-drawer-title"
-            className={`absolute right-0 top-0 flex h-full w-full max-w-md flex-col overflow-y-auto bg-white shadow-2xl transition-transform duration-200 ${
+            className={`absolute right-0 top-0 flex h-full w-full max-w-md flex-col overflow-y-auto bg-card shadow-2xl transition-transform duration-200 ${
               visible ? "translate-x-0" : "translate-x-full"
             }`}
           >
             <div className="flex items-start justify-between border-b border-border p-6">
               <div className="flex items-center gap-3">
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/5 text-primary">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent/10 text-accent">
                   <servicio.icon className="h-5 w-5" aria-hidden />
                 </span>
-                <h2 id="servicio-drawer-title" className="text-lg font-bold text-primary">
+                <h2 id="servicio-drawer-title" className="text-lg font-bold text-foreground">
                   {servicio.nombre}
                 </h2>
               </div>
@@ -102,7 +102,7 @@ export function ServicioDrawerProvider({ children }: { children: ReactNode }) {
                 <p key={parrafo}>{parrafo}</p>
               ))}
 
-              <h3 className="pt-2 text-base font-semibold text-primary">
+              <h3 className="pt-2 text-base font-semibold text-foreground">
                 Beneficios
               </h3>
               <ul className="space-y-3">
@@ -129,7 +129,7 @@ export function ServicioDrawerProvider({ children }: { children: ReactNode }) {
               <Link
                 href={`/servicios/${servicio.slug}`}
                 onClick={close}
-                className="flex items-center justify-center gap-1.5 py-1 text-sm font-semibold text-primary hover:text-accent"
+                className="flex items-center justify-center gap-1.5 py-1 text-sm font-semibold text-foreground hover:text-accent"
               >
                 Ver página completa
                 <ArrowRight className="h-4 w-4" aria-hidden />

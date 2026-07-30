@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 import { servicios } from "@/content/servicios";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -22,11 +23,11 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
       <Container className="flex h-18 items-center justify-between py-3">
         <Link
           href="/"
-          className="flex items-center gap-2 text-primary"
+          className="flex items-center gap-2 text-foreground"
           onClick={() => setOpen(false)}
         >
           <Image
@@ -48,7 +49,7 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm font-medium text-primary/80 transition-colors hover:text-accent",
+                "text-sm font-medium text-foreground/70 transition-colors hover:text-accent",
                 pathname === link.href && "text-accent"
               )}
             >
@@ -57,31 +58,35 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden items-center gap-2 lg:flex">
+          <ThemeToggle />
           <Button href="/contacto" size="sm">
             Pedir presupuesto
           </Button>
         </div>
 
-        <button
-          type="button"
-          className="inline-flex items-center justify-center rounded-md p-2 text-primary lg:hidden"
-          aria-label={open ? "Cerrar menú" : "Abrir menú"}
-          aria-expanded={open}
-          onClick={() => setOpen((prev) => !prev)}
-        >
-          {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-        </button>
+        <div className="flex items-center gap-1 lg:hidden">
+          <ThemeToggle />
+          <button
+            type="button"
+            className="inline-flex items-center justify-center rounded-md p-2 text-foreground"
+            aria-label={open ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={open}
+            onClick={() => setOpen((prev) => !prev)}
+          >
+            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
       </Container>
 
       {open && (
-        <div className="border-t border-border bg-white lg:hidden">
+        <div className="border-t border-border bg-background lg:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="rounded-md px-3 py-2 text-sm font-medium text-primary hover:bg-muted"
+                className="rounded-md px-3 py-2 text-sm font-medium text-foreground hover:bg-muted"
                 onClick={() => setOpen(false)}
               >
                 {link.label}
@@ -95,7 +100,7 @@ export function Header() {
                 <Link
                   key={servicio.slug}
                   href={`/servicios/${servicio.slug}`}
-                  className="block rounded-md px-3 py-2 text-sm text-primary/80 hover:bg-muted hover:text-accent"
+                  className="block rounded-md px-3 py-2 text-sm text-foreground/70 hover:bg-muted hover:text-accent"
                   onClick={() => setOpen(false)}
                 >
                   {servicio.nombre}

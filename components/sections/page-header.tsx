@@ -1,8 +1,8 @@
+import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
-import { ConnectedDotsIllustration } from "@/components/illustrations/connected-dots";
-import { ScanCornerIllustration } from "@/components/illustrations/scan-corner";
 
 type Breadcrumb = { label: string; href?: string };
 
@@ -11,20 +11,34 @@ export function PageHeader({
   title,
   description,
   breadcrumbs,
+  illustration,
+  background = true,
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   breadcrumbs?: Breadcrumb[];
+  illustration?: ReactNode;
+  background?: boolean;
 }) {
   return (
     <section className="relative overflow-hidden bg-primary py-16 text-white sm:py-20">
-      <div
-        className="bg-grid-pattern pointer-events-none absolute inset-0 opacity-30"
-        aria-hidden
-      />
-      <ConnectedDotsIllustration className="pointer-events-none absolute inset-0 h-full w-full text-white/40" />
-      <ScanCornerIllustration className="pointer-events-none absolute -right-10 -top-10 h-56 w-56 text-white/30" />
+      {background && (
+        <>
+          <Image
+            src="/images/page-header-bg.jpg"
+            alt=""
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div
+            className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-primary/50"
+            aria-hidden
+          />
+        </>
+      )}
+      {illustration}
       <Container className="relative">
         {breadcrumbs && breadcrumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-1.5 text-sm text-white/60">

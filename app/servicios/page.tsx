@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/sections/page-header";
 import { ServicioCard } from "@/components/sections/servicio-card";
 import { CTASection } from "@/components/sections/cta-section";
+import { ApertureIllustration } from "@/components/illustrations/aperture";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -21,6 +22,9 @@ export default function ServiciosPage() {
         title="Seguridad electrónica integral para tu hogar o negocio"
         description="Combinamos tecnología de punta con instalación profesional para que estés protegido las 24 horas, los 365 días del año."
         breadcrumbs={[{ label: "Inicio", href: "/" }, { label: "Servicios" }]}
+        illustration={
+          <ApertureIllustration className="pointer-events-none absolute -right-16 -top-16 h-96 w-96 text-white/50" />
+        }
       />
 
       <section className="py-20">

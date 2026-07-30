@@ -46,7 +46,6 @@ export function localBusinessJsonLd() {
     description: empresa.descripcion,
     url: siteUrl,
     telephone: empresa.telefono,
-    email: empresa.email,
     address: {
       "@type": "PostalAddress",
       addressLocality: empresa.direccion.ciudad,

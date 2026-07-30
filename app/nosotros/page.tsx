@@ -3,7 +3,8 @@ import { MapPin, ShieldCheck, Target, Users } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/sections/page-header";
 import { CTASection } from "@/components/sections/cta-section";
-import { ConnectedDotsIllustration } from "@/components/illustrations/connected-dots";
+import { SkylineIllustration } from "@/components/illustrations/skyline";
+import { PinClusterIllustration } from "@/components/illustrations/pin-cluster";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
@@ -42,6 +43,9 @@ export default function NosotrosPage() {
         title="Especialistas en seguridad electrónica en Buenos Aires"
         description="Ayudamos a familias, comercios e industrias a proteger lo que más les importa con tecnología confiable e instalación profesional."
         breadcrumbs={[{ label: "Inicio", href: "/" }, { label: "Nosotros" }]}
+        illustration={
+          <SkylineIllustration className="pointer-events-none absolute inset-x-0 bottom-0 h-40 w-full text-white/40" />
+        }
       />
 
       <section className="py-20">
@@ -77,7 +81,7 @@ export default function NosotrosPage() {
       </section>
 
       <section className="relative overflow-hidden border-t border-border bg-muted py-20">
-        <ConnectedDotsIllustration className="pointer-events-none absolute inset-0 h-full w-full text-primary/10" />
+        <PinClusterIllustration className="pointer-events-none absolute inset-x-0 bottom-0 h-32 w-full text-primary/15" />
         <Container className="relative flex flex-col items-center gap-4 text-center">
           <span className="relative flex h-12 w-12 items-center justify-center">
             <span className="absolute inset-0 animate-ping rounded-full bg-accent/20" aria-hidden />

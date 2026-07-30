@@ -1,20 +1,12 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
-import {
-  FacebookIcon,
-  InstagramIcon,
-  LinkedInIcon,
-  YouTubeIcon,
-} from "@/components/icons/social-icons";
+import { MapPin, Phone, ShieldCheck } from "lucide-react";
+import { InstagramIcon } from "@/components/icons/social-icons";
 import { servicios } from "@/content/servicios";
 import { empresa } from "@/lib/constants";
 import { Container } from "@/components/ui/container";
 
 const socialLinks = [
-  { label: "Facebook", href: empresa.redes.facebook, icon: FacebookIcon },
   { label: "Instagram", href: empresa.redes.instagram, icon: InstagramIcon },
-  { label: "LinkedIn", href: empresa.redes.linkedin, icon: LinkedInIcon },
-  { label: "YouTube", href: empresa.redes.youtube, icon: YouTubeIcon },
 ];
 
 export function Footer() {
@@ -94,12 +86,6 @@ export function Footer() {
               <Phone className="h-4 w-4 shrink-0 text-accent" aria-hidden />
               <a href={`tel:${empresa.telefonoTelHref}`} className="hover:text-accent">
                 {empresa.telefono}
-              </a>
-            </li>
-            <li className="flex items-center gap-2">
-              <Mail className="h-4 w-4 shrink-0 text-accent" aria-hidden />
-              <a href={`mailto:${empresa.email}`} className="hover:text-accent">
-                {empresa.email}
               </a>
             </li>
           </ul>

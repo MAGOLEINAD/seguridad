@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, MapPin, Phone } from "lucide-react";
 import { servicios } from "@/content/servicios";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/sections/page-header";
-import { ScanCornerIllustration } from "@/components/illustrations/scan-corner";
+import { ChatPulseIllustration } from "@/components/illustrations/chat-pulse";
 import { empresa, whatsappLink } from "@/lib/constants";
 import { buildMetadata } from "@/lib/seo";
 
@@ -20,12 +20,6 @@ const infoItems = [
     title: "Teléfono",
     value: empresa.telefono,
     href: `tel:${empresa.telefonoTelHref}`,
-  },
-  {
-    icon: Mail,
-    title: "Email",
-    value: empresa.email,
-    href: `mailto:${empresa.email}`,
   },
   {
     icon: MapPin,
@@ -47,30 +41,31 @@ export default function ContactoPage() {
         title="Escribinos por WhatsApp y pedí tu presupuesto sin cargo"
         description="Es la forma más rápida de contactarnos: contanos qué necesitás proteger y te asesoramos al toque."
         breadcrumbs={[{ label: "Inicio", href: "/" }, { label: "Contacto" }]}
+        background={false}
+        illustration={
+          <ChatPulseIllustration className="pointer-events-none absolute -right-6 -top-10 h-52 w-52 text-white/20 sm:-right-10 sm:-top-10 sm:h-80 sm:w-80 sm:text-white/40" />
+        }
       />
 
       <section className="py-20">
         <Container className="grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-3">
-            <div className="relative overflow-hidden rounded-2xl border border-border bg-primary p-8 text-white sm:p-10">
-              <ScanCornerIllustration className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 text-white/25" />
-              <div className="relative">
-                <h2 className="text-2xl font-bold tracking-tight">
-                  Hablemos por WhatsApp
-                </h2>
-                <p className="mt-3 text-white/75">
-                  Tocá el botón, contanos qué querés proteger y en minutos te
-                  respondemos con la mejor solución y un presupuesto sin cargo.
-                </p>
-                <a
-                  href={whatsappLink()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-7 inline-flex items-center justify-center rounded-full bg-[#25D366] px-8 py-3.5 text-base font-semibold text-white transition-opacity hover:opacity-90"
-                >
-                  Escribinos por WhatsApp
-                </a>
-              </div>
+            <div className="rounded-2xl border border-border bg-primary p-8 text-white sm:p-10">
+              <h2 className="text-2xl font-bold tracking-tight">
+                Hablemos por WhatsApp
+              </h2>
+              <p className="mt-3 text-white/75">
+                Tocá el botón, contanos qué querés proteger y en minutos te
+                respondemos con la mejor solución y un presupuesto sin cargo.
+              </p>
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-7 inline-flex items-center justify-center rounded-full bg-[#25D366] px-8 py-3.5 text-base font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                Escribinos por WhatsApp
+              </a>
             </div>
 
             <div className="mt-8">

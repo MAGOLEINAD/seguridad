@@ -6,7 +6,6 @@ export const empresa = {
   telefono: "11 5803-6300",
   telefonoTelHref: "+541158036300",
   telefonoWhatsapp: "5491158036300",
-  email: "info@romeoseguridad.com",
   direccion: {
     calle: "Buenos Aires",
     ciudad: "Buenos Aires",
@@ -15,12 +14,7 @@ export const empresa = {
   },
   horario: "Lunes a viernes de 9 a 18 h",
   redes: {
-    facebook: "https://facebook.com/romeoseguridad",
-    instagram: "https://instagram.com/romeoseguridad",
-    linkedin: "https://linkedin.com/company/romeoseguridad",
-    youtube: "https://youtube.com/@romeoseguridad",
-    x: "https://x.com/romeoseguridad",
-    tiktok: "https://tiktok.com/@romeoseguridad",
+    instagram: "https://instagram.com/romeo_seguridad",
   },
 } as const;
 

@@ -1,12 +1,13 @@
 import { servicios } from "@/content/servicios";
 import { Container } from "@/components/ui/container";
 import { ServicioCard } from "@/components/sections/servicio-card";
-import { ScanCornerIllustration } from "@/components/illustrations/scan-corner";
+import { ServiciosSwiper } from "@/components/sections/servicios-swiper";
+import { BlueprintGridIllustration } from "@/components/illustrations/blueprint-grid";
 
 export function ServiciosGrid() {
   return (
     <section className="relative overflow-hidden bg-muted py-20">
-      <ScanCornerIllustration className="pointer-events-none absolute -right-16 -top-16 h-72 w-72 text-primary/10" />
+      <BlueprintGridIllustration className="pointer-events-none absolute -right-20 -top-10 h-80 w-80 text-primary/20" />
       <Container className="relative">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-accent">
@@ -21,7 +22,11 @@ export function ServiciosGrid() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 sm:hidden">
+          <ServiciosSwiper />
+        </div>
+
+        <div className="mt-14 hidden gap-6 sm:grid sm:grid-cols-2 lg:grid-cols-3">
           {servicios.map((servicio) => (
             <ServicioCard key={servicio.slug} slug={servicio.slug} />
           ))}

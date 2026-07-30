@@ -14,7 +14,7 @@ export function ServicioCard({ slug }: { slug: string }) {
     <button
       type="button"
       onClick={() => open(slug)}
-      className="group flex flex-col rounded-2xl border border-border bg-white p-7 text-left shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+      className="group flex h-full w-full flex-col rounded-2xl border border-border bg-white p-7 text-left shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
     >
       <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary transition-colors group-hover:bg-accent group-hover:text-accent-foreground">
         <Icon className="h-6 w-6" aria-hidden />

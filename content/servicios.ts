@@ -89,12 +89,13 @@ export const servicios: Servicio[] = [
     slug: "cajas-fuertes",
     nombre: "Cajas Fuertes",
     descripcionCorta:
-      "Cajas fuertes de alta resistencia para el hogar y el negocio, con apertura electrónica o biométrica.",
+      "Cajas fuertes hechas a medida, de alta resistencia, con apertura electrónica o biométrica.",
     descripcionLarga: [
-      "Ofrecemos una línea de cajas fuertes de distintos tamaños y niveles de resistencia, ideales para proteger documentación, dinero y objetos de valor en el hogar o la empresa.",
-      "Modelos con apertura electrónica, biométrica o combinada, y asesoramiento para elegir la caja fuerte adecuada según el uso y el nivel de seguridad requerido.",
+      "Fabricamos cajas fuertes a medida, diseñadas según el espacio disponible y el nivel de seguridad que necesites, ideales para proteger documentación, dinero y objetos de valor en el hogar o la empresa.",
+      "Modelos con apertura electrónica, biométrica o combinada, y asesoramiento para definir el tamaño, la resistencia y las características de la caja fuerte a medida más adecuada para tu caso.",
     ],
     beneficios: [
+      "Fabricación a medida según tus necesidades y el espacio disponible",
       "Distintos tamaños y niveles de resistencia",
       "Apertura electrónica, biométrica o combinada",
       "Ideal para hogares, oficinas y comercios",
@@ -102,8 +103,8 @@ export const servicios: Servicio[] = [
     ],
     icon: Lock,
     keywords: [
-      "cajas fuertes Buenos Aires",
-      "caja fuerte para hogar",
+      "cajas fuertes a medida Buenos Aires",
+      "caja fuerte a medida para hogar",
       "caja fuerte biométrica",
     ],
   },

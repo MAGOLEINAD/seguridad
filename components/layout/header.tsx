@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, ShieldCheck, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { servicios } from "@/content/servicios";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
@@ -28,7 +29,14 @@ export function Header() {
           className="flex items-center gap-2 text-primary"
           onClick={() => setOpen(false)}
         >
-          <ShieldCheck className="h-7 w-7 text-accent" aria-hidden />
+          <Image
+            src="/images/logo-mark.png"
+            alt=""
+            width={465}
+            height={400}
+            className="h-9 w-auto"
+            priority
+          />
           <span className="text-lg font-bold tracking-tight">
             Romeo Seguridad
           </span>

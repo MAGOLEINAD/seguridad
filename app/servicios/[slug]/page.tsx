@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button";
 import { PageHeader } from "@/components/sections/page-header";
 import { ServicioCard } from "@/components/sections/servicio-card";
 import { CTASection } from "@/components/sections/cta-section";
-import { ScanCornerIllustration } from "@/components/illustrations/scan-corner";
 import { whatsappLink } from "@/lib/constants";
 import { buildMetadata, breadcrumbJsonLd, servicioJsonLd } from "@/lib/seo";
 
@@ -68,6 +67,13 @@ export default async function ServicioDetailPage({ params }: Props) {
           { label: "Servicios", href: "/servicios" },
           { label: servicio.nombre },
         ]}
+        illustration={
+          <servicio.icon
+            className="pointer-events-none absolute -right-8 -top-8 h-72 w-72 -rotate-12 text-white/10"
+            strokeWidth={1}
+            aria-hidden
+          />
+        }
       />
 
       <section className="py-20">
@@ -92,29 +98,26 @@ export default async function ServicioDetailPage({ params }: Props) {
             </ul>
           </div>
 
-          <aside className="relative h-fit overflow-hidden rounded-2xl border border-border bg-primary p-7 text-white">
-            <ScanCornerIllustration className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 text-white/25" />
-            <div className="relative">
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent/15 text-accent">
-                <servicio.icon className="h-5 w-5" aria-hidden />
-              </span>
-              <h2 className="mt-4 text-lg font-semibold">
-                ¿Te interesa este servicio?
-              </h2>
-              <p className="mt-2 text-sm text-white/70">
-                Pedí un presupuesto sin cargo por WhatsApp y te asesoramos para
-                encontrar la mejor solución.
-              </p>
-              <Button
-                href={whatsappLink(
-                  `Hola, quiero más información sobre ${servicio.nombre.toLowerCase()}.`
-                )}
-                external
-                className="mt-6 w-full"
-              >
-                Pedir por WhatsApp
-              </Button>
-            </div>
+          <aside className="h-fit rounded-2xl border border-border bg-primary p-7 text-white">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent/15 text-accent">
+              <servicio.icon className="h-5 w-5" aria-hidden />
+            </span>
+            <h2 className="mt-4 text-lg font-semibold">
+              ¿Te interesa este servicio?
+            </h2>
+            <p className="mt-2 text-sm text-white/70">
+              Pedí un presupuesto sin cargo por WhatsApp y te asesoramos para
+              encontrar la mejor solución.
+            </p>
+            <Button
+              href={whatsappLink(
+                `Hola, quiero más información sobre ${servicio.nombre.toLowerCase()}.`
+              )}
+              external
+              className="mt-6 w-full"
+            >
+              Pedir por WhatsApp
+            </Button>
           </aside>
         </Container>
       </section>

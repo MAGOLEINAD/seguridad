@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Clock, HeadphonesIcon, ShieldCheck, Wrench } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
@@ -26,20 +27,32 @@ const items = [
 
 export function TrustSection() {
   return (
-    <section className="border-b border-border py-16">
+    <section className="border-b border-border py-16 sm:py-20">
       <Container>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map(({ icon: Icon, title, description }) => (
-            <div key={title} className="flex flex-col items-start gap-3">
-              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary">
-                <Icon className="h-6 w-6" aria-hidden />
-              </span>
-              <p className="font-semibold text-primary">{title}</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                {description}
-              </p>
-            </div>
-          ))}
+        <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-xl sm:aspect-[16/10] lg:aspect-[4/5]">
+            <Image
+              src="/images/smart-lock.jpg"
+              alt="Cerradura inteligente instalada en el acceso de una vivienda"
+              fill
+              className="object-cover"
+              sizes="(min-width: 1024px) 40vw, 100vw"
+            />
+          </div>
+
+          <div className="grid gap-8 sm:grid-cols-2">
+            {items.map(({ icon: Icon, title, description }) => (
+              <div key={title} className="flex flex-col items-start gap-3">
+                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/5 text-primary">
+                  <Icon className="h-6 w-6" aria-hidden />
+                </span>
+                <p className="font-semibold text-primary">{title}</p>
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  {description}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </Container>
     </section>

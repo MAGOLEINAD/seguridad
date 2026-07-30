@@ -27,7 +27,9 @@ export function Hero() {
           </span>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-            Protegiendo lo que{" "}
+            Protegiendo lo
+            <br className="hidden sm:inline" /> que{" "}
+            <br className="sm:hidden" />
             <span className="text-accent">más amás</span>
           </h1>
 

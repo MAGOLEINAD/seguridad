@@ -18,7 +18,7 @@ export function ServiciosGrid() {
           </h2>
           <p className="mt-4 text-muted-foreground">
             Diseñamos e instalamos sistemas a medida para hogares, comercios
-            e industrias en Buenos Aires.
+            e industrias en CABA.
           </p>
         </div>
 

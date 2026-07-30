@@ -1,5 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Phone, ShieldCheck } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import { InstagramIcon } from "@/components/icons/social-icons";
 import { servicios } from "@/content/servicios";
 import { empresa } from "@/lib/constants";
@@ -15,7 +16,13 @@ export function Footer() {
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <div className="flex items-center gap-2 text-white">
-            <ShieldCheck className="h-6 w-6 text-accent" aria-hidden />
+            <Image
+              src="/images/logo-mark-accent.png"
+              alt=""
+              width={465}
+              height={400}
+              className="h-9 w-9 shrink-0 object-contain"
+            />
             <span className="text-base font-bold">{empresa.nombre}</span>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-white/70">
